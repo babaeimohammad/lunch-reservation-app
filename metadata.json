@@ -1,0 +1,5 @@
+{
+  "name": "Corporate Lunch Ordering System",
+  "description": "An application for employees to order their lunch for the next day and for administrators to manage menus and reports. This app is designed with a simple, mobile-first interface.",
+  "requestFramePermissions": []
+}
